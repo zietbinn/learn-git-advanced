@@ -1,4 +1,1 @@
-hello git
-hello again
-another line
-branch test
+conflict from feature
